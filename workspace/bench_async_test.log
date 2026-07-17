@@ -1,0 +1,140 @@
+[2026-07-17 09:45:40][[35minfo[0m][main.cpp:487]:Config input=4k-tokyo-drive-thru-ikebukuro.mp4 output=output_async_test.mp4 gpu=0 async_write=1 queue_size=8 drop_oldest=0 warmup=20 max_frames=80
+[2026-07-17 09:45:40][[35minfo[0m][main.cpp:490]:Tasks det=1 road=1 depth=1 lane=1
+[2026-07-17 09:45:40][[33mwarn[0m][trt_builder.cpp:33]:NVInfer: The getMaxBatchSize() function should not be used with an engine built from a network created with NetworkDefinitionCreationFlag::kEXPLICIT_BATCH flag. This function will always return 1.
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:177]:Infer 0x7fcb6c013680 detail
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:178]:	Base device: [ID 0]<NVIDIA GeForce RTX 3090>[arch 8.6][GMEM 20.66 GB/23.59 GB]
+[2026-07-17 09:45:40][[33mwarn[0m][trt_builder.cpp:33]:NVInfer: The getMaxBatchSize() function should not be used with an engine built from a network created with NetworkDefinitionCreationFlag::kEXPLICIT_BATCH flag. This function will always return 1.
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:179]:	Max Batch Size: 1
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:180]:	Inputs: 1
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:184]:		0.images : shape {1 x 3 x 640 x 640}, Float32
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:187]:	Outputs: 1
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:191]:		0.output : shape {1 x 25200 x 85}, Float32
+[2026-07-17 09:45:40][[33mwarn[0m][trt_builder.cpp:33]:NVInfer: The getMaxBatchSize() function should not be used with an engine built from a network created with NetworkDefinitionCreationFlag::kEXPLICIT_BATCH flag. This function will always return 1.
+[2026-07-17 09:45:40][[33mwarn[0m][trt_builder.cpp:33]:NVInfer: The getMaxBatchSize() function should not be used with an engine built from a network created with NetworkDefinitionCreationFlag::kEXPLICIT_BATCH flag. This function will always return 1.
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:177]:Infer 0x7fcb28000ec0 detail
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:178]:	Base device: [ID 0]<NVIDIA GeForce RTX 3090>[arch 8.6][GMEM 20.44 GB/23.59 GB]
+[2026-07-17 09:45:40][[33mwarn[0m][trt_builder.cpp:33]:NVInfer: The getMaxBatchSize() function should not be used with an engine built from a network created with NetworkDefinitionCreationFlag::kEXPLICIT_BATCH flag. This function will always return 1.
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:179]:	Max Batch Size: 1
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:180]:	Inputs: 1
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:184]:		0.data : shape {1 x 3 x 512 x 896}, Float32
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:187]:	Outputs: 1
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:191]:		0.tf.identity : shape {1 x 512 x 896 x 4}, Float32
+[2026-07-17 09:45:40][[33mwarn[0m][trt_builder.cpp:33]:NVInfer: The getMaxBatchSize() function should not be used with an engine built from a network created with NetworkDefinitionCreationFlag::kEXPLICIT_BATCH flag. This function will always return 1.
+[2026-07-17 09:45:40][[33mwarn[0m][trt_builder.cpp:33]:NVInfer: The getMaxBatchSize() function should not be used with an engine built from a network created with NetworkDefinitionCreationFlag::kEXPLICIT_BATCH flag. This function will always return 1.
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:177]:Infer 0x7fcb2c000ee0 detail
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:178]:	Base device: [ID 0]<NVIDIA GeForce RTX 3090>[arch 8.6][GMEM 19.83 GB/23.59 GB]
+[2026-07-17 09:45:40][[33mwarn[0m][trt_builder.cpp:33]:NVInfer: The getMaxBatchSize() function should not be used with an engine built from a network created with NetworkDefinitionCreationFlag::kEXPLICIT_BATCH flag. This function will always return 1.
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:179]:	Max Batch Size: 1
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:180]:	Inputs: 1
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:184]:		0.input.1 : shape {1 x 3 x 256 x 320}, Float32
+[2026-07-17 09:45:40][[35minfo[0m][t[h264 @ 0x558f35b0fbc0] illegal short term buffer state detected
+rt_infer.cpp:187]:	Outputs: 6
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:191]:		0.2489 : shape {1 x 1 x 16 x 20}, Float32
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:191]:		1.2491 : shape {1 x 1 x 32 x 40}, Float32
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:191]:		2.2493 : shape {1 x 1 x 64 x 80}, Float32
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:191]:		3.2495 : shape {1 x 1 x 128 x 160}, Float32
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:191]:		4.2497 : shape {1 x 1 x 256 x 320}, Float32
+[2026-07-17 09:45:40][[35minfo[0m][trt_infer.cpp:191]:		5.2499 : shape {1 x 1 x 256 x 320}, Float32
+[2026-07-17 09:45:40][[33mwarn[0m][trt_builder.cpp:33]:NVInfer: The getMaxBatchSize() function should not be used with an engine built from a network created with NetworkDefinitionCreationFlag::kEXPLICIT_BATCH flag. This function will always return 1.
+[2026-07-17 09:45:41][[33mwarn[0m][trt_builder.cpp:33]:NVInfer: The getMaxBatchSize() function should not be used with an engine built from a network created with NetworkDefinitionCreationFlag::kEXPLICIT_BATCH flag. This function will always return 1.
+[2026-07-17 09:45:41][[35minfo[0m][trt_infer.cpp:177]:Infer 0x7fcb10000eb0 detail
+[2026-07-17 09:45:41][[35minfo[0m][trt_infer.cpp:178]:	Base device: [ID 0]<NVIDIA GeForce RTX 3090>[arch 8.6][GMEM 19.53 GB/23.59 GB]
+[2026-07-17 09:45:41][[33mwarn[0m][trt_builder.cpp:33]:NVInfer: The getMaxBatchSize() function should not be used with an engine built from a network created with NetworkDefinitionCreationFlag::kEXPLICIT_BATCH flag. This function will always return 1.
+[2026-07-17 09:45:41][[35minfo[0m][trt_infer.cpp:179]:	Max Batch Size: 1
+[2026-07-17 09:45:41][[35minfo[0m][trt_infer.cpp:180]:	Inputs: 1
+[2026-07-17 09:45:41][[35minfo[0m][trt_infer.cpp:184]:		0.input.1 : shape {1 x 3 x 288 x 800}, Float32
+[2026-07-17 09:45:41][[35minfo[0m][trt_infer.cpp:187]:	Outputs: 1
+[2026-07-17 09:45:41][[35minfo[0m][trt_infer.cpp:191]:		0.points : shape {1 x 18 x 4}, Float32
+[2026-07-17 09:45:41][[33mwarn[0m][trt_builder.cpp:33]:NVInfer: The getMaxBatchSize() function should not be used with an engine built from a network created with NetworkDefinitionCreationFlag::kEXPLICIT_BATCH flag. This function will always return 1.
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:567]:Video opened: fps=30.00, width=640, height=360
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:41][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:619]:Process
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:625]:Async writer written=80 dropped=0
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:106]:Benchmark writer_thread    count=80 avg=10.928 ms p50=10.438 ms p90=11.960 ms p99=16.970 ms fps=91.51
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:630]:Processed frames=80 warmup=20 measured=60
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:106]:Benchmark read             count=60 avg=0.671 ms p50=0.638 ms p90=0.724 ms p99=0.823 ms fps=1489.70
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:106]:Benchmark process_frame    count=60 avg=15.807 ms p50=15.668 ms p90=16.099 ms p99=17.174 ms fps=63.26
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:106]:Benchmark output_submit    count=60 avg=0.009 ms p50=0.009 ms p90=0.012 ms p99=0.014 ms fps=105573.95
+[2026-07-17 09:45:42][[35minfo[0m][main.cpp:106]:Benchmark loop_total       count=60 avg=16.488 ms p50=16.386 ms p90=16.729 ms p99=18.995 ms fps=60.65
+[2026-07-17 09:45:42][[35minfo[0m][lane.cpp:110]:Engine destroy.
+[2026-07-17 09:45:42][[35minfo[0m][ldrn.cpp:100]:Engine destroy.
+[2026-07-17 09:45:43][[35minfo[0m][road.cpp:108]:Engine destroy.
+[2026-07-17 09:45:43][[35minfo[0m][yolo.cpp:287]:Engine destroy.

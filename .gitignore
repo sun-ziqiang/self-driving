@@ -1,0 +1,34 @@
+# Local dependencies and build outputs
+.local_deps/
+objs/
+workspace/pro
+workspace/*.trtmodel
+workspace/*.engine
+
+# Large model artifacts
+workspace/*.onnx
+workspace/model_downloads/
+workspace/**/*.pb
+workspace/**/*.tflite
+workspace/**/*.mlmodel
+workspace/**/*.bin
+workspace/**/*.tar.gz
+workspace/**/*.done
+
+# Generated videos and frame dumps
+workspace/*.mp4
+workspace/frames_input/
+workspace/frames_output/
+
+# Keep benchmark evidence and lightweight visual artifacts
+!workspace/*.log
+!workspace/*.md
+!workspace/*.py
+!workspace/*.jpg
+!workspace/imgs/
+!workspace/imgs/*.jpg
+
+# Editor and OS noise
+.vscode/
+.DS_Store
+*.swp
